@@ -1,4 +1,4 @@
-# QCS-Python
+# QCS
 Author: Sasha Usenko <Sasha@leidencryogenics.com>
 
 Python library to control the Quad Current source (QCS)
